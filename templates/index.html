@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Data Engineering Agent</title>
+
+    <link
+        rel="stylesheet"
+        href="{{ url_for('static', filename='style.css') }}"
+    >
+</head>
+
+<body>
+
+    <div class="container">
+
+        <div class="header">
+            Data Engineering Agent
+        </div>
+
+        <div id="chat-container">
+
+        </div>
+
+        <div class="input-area">
+
+            <textarea
+                id="message-input"
+                placeholder="Describe your data pipeline needs..."
+            ></textarea>
+
+            <button class="send-button" onclick="sendMessage()">
+                ↑
+            </button>
+
+        </div>
+
+    </div>
+
+    <script
+        src="{{ url_for('static', filename='script.js') }}">
+    </script>
+
+</body>
+</html>
