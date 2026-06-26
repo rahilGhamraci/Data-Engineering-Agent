@@ -1,5 +1,7 @@
+Suggested Prompt:
 I need a pipeline that ingests customer transactions from CSV files, stores them in a data warehouse and creates daily sales reports.
 
+Suggested clarification answers:
 1. The pipeline will process approximately 3 to 5 million transactions per day. The CSV files are generated daily and range from 1 GB to 3 GB in size.
 
 2. The CSV files follow the schema below:
